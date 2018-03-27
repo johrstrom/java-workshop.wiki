@@ -8,12 +8,14 @@ Refactor your code a little bit to accommodate
 * writing json files
 
 Implement this interface, replacing the Foo class with your own from the previous assignment.
-`public interface FooReaderWriter {
+```
+public interface FooReaderWriter {
      public void writeCSV(List<Foo> foos);
      public void appendCSV(Foo foo);
      public List<Foo> readCSV(String filename);
      public void writeJSONFile(String filename);
-`
+}
+```
 
 The CLI boot args should now looks something like
 
